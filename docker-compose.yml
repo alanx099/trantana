@@ -1,0 +1,29 @@
+services:
+  trentana-local:
+    image: nginx:alpine
+    container_name: trentana-local
+    restart: unless-stopped
+    volumes:
+      - ./site:/usr/share/nginx/html:ro
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    expose:
+      - "80"
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: trantana-proxy
+    restart: unless-stopped
+    depends_on:
+      - trentana-local
+    ports:
+      - "8080:80"
+      - "8443:443"
+      - "8443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  caddy_data:
+  caddy_config:

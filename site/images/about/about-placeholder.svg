@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" role="img" aria-labelledby="title desc">
+  <title id="title">Trentana studio placeholder</title>
+  <desc id="desc">Apstraktna neutralna kompozicija kao privremena zamjena za fotografiju autorice.</desc>
+  <rect width="1000" height="1250" fill="#ded8cc"/>
+  <circle cx="690" cy="310" r="190" fill="#a14834" opacity=".82"/>
+  <path d="M180 1060c40-310 180-550 385-550s265 245 285 550z" fill="#282823"/>
+  <path d="M0 910c190-95 345-110 520-42s320 51 480-47v429H0z" fill="#f5f2eb" opacity=".72"/>
+  <text x="70" y="110" fill="#282823" font-family="Georgia,serif" font-size="34">Trentana studio</text>
+  <text x="70" y="1165" fill="#282823" font-family="Arial,sans-serif" font-size="20" letter-spacing="5">GOTTA DO IT.</text>
+</svg>
+

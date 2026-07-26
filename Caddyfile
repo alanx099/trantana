@@ -1,0 +1,4 @@
+local.trantana.com {
+    encode zstd gzip
+    reverse_proxy trentana-local:80
+}

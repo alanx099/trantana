@@ -1,0 +1,104 @@
+{
+  "collections": [
+    {
+      "id": "zodiac",
+      "title": "Zodiac",
+      "description": "Dvanaest znakova, dvanaest karaktera. Ograničena kolekcija od 15 primjeraka po radu.",
+      "artworks": [
+        {"id":"TR-ZOD-001","title":"Aries","smallImage":"images/small/ZODIAC/Aries.webp","originalImage":"images/original/ZODIAC/Aries.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
+        {"id":"TR-ZOD-002","title":"Taurus","smallImage":"images/small/ZODIAC/Taurus.webp","originalImage":"images/original/ZODIAC/Taurus.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
+        {"id":"TR-ZOD-003","title":"Gemini","smallImage":"images/small/ZODIAC/Gemini.webp","originalImage":"images/original/ZODIAC/Gemini.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
+        {"id":"TR-ZOD-004","title":"Cancer","smallImage":"images/small/ZODIAC/Cancer.webp","originalImage":"images/original/ZODIAC/Cancer.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
+        {"id":"TR-ZOD-005","title":"Leo","smallImage":"images/small/ZODIAC/Leo.webp","originalImage":"images/original/ZODIAC/Leo.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
+        {"id":"TR-ZOD-006","title":"Virgo","smallImage":"images/small/ZODIAC/Virgo.webp","originalImage":"images/original/ZODIAC/Virgo.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
+        {"id":"TR-ZOD-007","title":"Libra","smallImage":"images/small/ZODIAC/Libra.webp","originalImage":"images/original/ZODIAC/Libra.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
+        {"id":"TR-ZOD-008","title":"Scorpio","smallImage":"images/small/ZODIAC/Scorpio.webp","originalImage":"images/original/ZODIAC/Scorpio.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
+        {"id":"TR-ZOD-009","title":"Sagittarius","smallImage":"images/small/ZODIAC/Sagittarius.webp","originalImage":"images/original/ZODIAC/Sagittarius.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
+        {"id":"TR-ZOD-010","title":"Capricorn","smallImage":"images/small/ZODIAC/Capricorn.webp","originalImage":"images/original/ZODIAC/Capricorn.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
+        {"id":"TR-ZOD-011","title":"Aquarius","smallImage":"images/small/ZODIAC/Aquarius.webp","originalImage":"images/original/ZODIAC/Aquarius.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
+        {"id":"TR-ZOD-012","title":"Pisces","smallImage":"images/small/ZODIAC/Pisces.webp","originalImage":"images/original/ZODIAC/Pisces.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35}
+      ]
+    },
+    {
+      "id": "art-deco",
+      "title": "Art Deco",
+      "description": "Snažne linije, duboki tonovi i elegancija prošlih desetljeća.",
+      "artworks": [
+        {"id":"TR-DEC-001","title":"Goddess","smallImage":"images/small/Art Deco/Goddess.webp","originalImage":"images/original/Art Deco/Goddess.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DEC-002","title":"Mistress","smallImage":"images/small/Art Deco/Mistress.webp","originalImage":"images/original/Art Deco/Mistress.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DEC-003","title":"Tango","smallImage":"images/small/Art Deco/Tango.webp","originalImage":"images/original/Art Deco/Tango.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DEC-004","title":"Passion","smallImage":"images/small/Art Deco/Passion.webp","originalImage":"images/original/Art Deco/Passion.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DEC-005","title":"Teatrica","smallImage":"images/small/Art Deco/Teatrica.webp","originalImage":"images/original/Art Deco/Teatrica.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DEC-006","title":"Writer","smallImage":"images/small/Art Deco/Writer.webp","originalImage":"images/original/Art Deco/Writer.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DEC-007","title":"Emerald","smallImage":"images/small/Art Deco/Emerald_.webp","originalImage":"images/original/Art Deco/Emerald_.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DEC-008","title":"Birds of a Feather","smallImage":"images/small/Art Deco/Birds_Of_A_Feather.webp","originalImage":"images/original/Art Deco/Birds_Of_A_Feather.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DEC-009","title":"90's Bloody Halloween","smallImage":"images/small/Art Deco/90'_Bloody_Halloween.webp","originalImage":"images/original/Art Deco/90'_Bloody_Halloween.webp","orientation":"portrait","limitedEdition":false}
+      ]
+    },
+    {
+      "id": "dance-study",
+      "title": "Dance Study",
+      "description": "Studije pokreta, bliskosti i tihe snage tijela.",
+      "artworks": [
+        {"id":"TR-DAN-001","title":"Core Connection","smallImage":"images/small/Dance Study/Core_Connection.webp","originalImage":"images/original/Dance Study/Core_Connection.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DAN-002","title":"Peak sa svjetlom","smallImage":"images/small/Dance Study/Peak_Sa_Svjetlom.webp","originalImage":"images/original/Dance Study/Peak_Sa_Svjetlom.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DAN-003","title":"Respect","smallImage":"images/small/Dance Study/Respect.webp","originalImage":"images/original/Dance Study/Respect.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DAN-004","title":"Trance","smallImage":"images/small/Dance Study/Trance.webp","originalImage":"images/original/Dance Study/Trance.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DAN-005","title":"Trust","smallImage":"images/small/Dance Study/Trust.webp","originalImage":"images/original/Dance Study/Trust.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DAN-006","title":"Vulnerability","smallImage":"images/small/Dance Study/Vulnerability.webp","originalImage":"images/original/Dance Study/Vulnerability.webp","orientation":"portrait","limitedEdition":false}
+      ]
+    },
+    {
+      "id": "cocktails",
+      "title": "Cocktails",
+      "description": "Mali rituali, ljetne boje i priče ispričane uz piće.",
+      "artworks": [
+        {"id":"TR-COC-001","title":"Cosmopolitana","smallImage":"images/small/Cocktails/Cosmopolitana.webp","originalImage":"images/original/Cocktails/Cosmopolitana.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-COC-002","title":"Piña Colada","smallImage":"images/small/Cocktails/Pina_Colada.webp","originalImage":"images/original/Cocktails/Pina_Colada.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-COC-003","title":"Splash","smallImage":"images/small/Cocktails/Splash.webp","originalImage":"images/original/Cocktails/Splash.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-COC-004","title":"Beer in Kraljev Gaj","smallImage":"images/small/Cocktails/Beer_In_Kraljev_Gaj.webp","originalImage":"images/original/Cocktails/Beer_In_Kraljev_Gaj.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-COC-005","title":"Matcha in Vienna","smallImage":"images/small/Cocktails/Matcha_In_Vienna.webp","originalImage":"images/original/Cocktails/Matcha_In_Vienna.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-COC-006","title":"Cherry Limeade","smallImage":"images/small/Cocktails/Cherry_Limeade.webp","originalImage":"images/original/Cocktails/Cherry_Limeade.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-COC-007","title":"Under the Bugenvilija","smallImage":"images/small/Cocktails/Under_The_Bugenvilija.webp","originalImage":"images/original/Cocktails/Under_The_Bugenvilija.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-COC-008","title":"Blueberry Colada","smallImage":"images/small/Cocktails/Blueberry_Colada.webp","originalImage":"images/original/Cocktails/Blueberry_Colada.webp","orientation":"portrait","limitedEdition":false}
+      ]
+    },
+    {
+      "id": "fall-and-bells",
+      "title": "Fall & Bells",
+      "description": "Topli okusi i mirna atmosfera hladnijih dana.",
+      "artworks": [
+        {"id":"TR-FAL-001","title":"Apple Cider","smallImage":"images/small/Fall And Bells/Apple_Cider.webp","originalImage":"images/original/Fall And Bells/Apple_Cider.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-FAL-002","title":"Apple Pie","smallImage":"images/small/Fall And Bells/Apple_Pie.webp","originalImage":"images/original/Fall And Bells/Apple_Pie.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-FAL-003","title":"September Date","smallImage":"images/small/Fall And Bells/September_Date.webp","originalImage":"images/original/Fall And Bells/September_Date.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-FAL-004","title":"Chocolate Pie","smallImage":"images/small/Fall And Bells/Chocolate_Pie_Bez_Crte.webp","originalImage":"images/original/Fall And Bells/Chocolate_Pie_Bez_Crte.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-FAL-005","title":"Mulled Wine","smallImage":"images/small/Fall And Bells/Mulled_Wine.webp","originalImage":"images/original/Fall And Bells/Mulled_Wine.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-FAL-006","title":"Let's Stay In","smallImage":"images/small/Fall And Bells/Let's_Stay_In.webp","originalImage":"images/original/Fall And Bells/Let's_Stay_In.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-FAL-007","title":"Blueberry Pie","smallImage":"images/small/Fall And Bells/Blueberry_Pie_S_Crtom.webp","originalImage":"images/original/Fall And Bells/Blueberry_Pie_S_Crtom.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-FAL-008","title":"Cherry Pie","smallImage":"images/small/Fall And Bells/Cherry_Pie_S_Crtom.webp","originalImage":"images/original/Fall And Bells/Cherry_Pie_S_Crtom.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-FAL-009","title":"Hot Chocolate","smallImage":"images/small/Fall And Bells/Hot_Chocolate.webp","originalImage":"images/original/Fall And Bells/Hot_Chocolate.webp","orientation":"portrait","limitedEdition":false}
+      ]
+    },
+    {
+      "id": "back-to-basics",
+      "title": "Back to Basics",
+      "description": "Razglednice za male poruke, poklone i svakodnevne trenutke.",
+      "artworks": [
+        {"id":"TR-BAS-001","title":"El Maestro","smallImage":"images/small/(Razglednice) Back To Basics/El_Maestro.webp","originalImage":"images/original/(Razglednice) Back To Basics/El_Maestro.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-002","title":"Girl Dinner","smallImage":"images/small/(Razglednice) Back To Basics/Girl_Dinner.webp","originalImage":"images/original/(Razglednice) Back To Basics/Girl_Dinner.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-003","title":"You Are Fire","smallImage":"images/small/(Razglednice) Back To Basics/You_Are_Fire.webp","originalImage":"images/original/(Razglednice) Back To Basics/You_Are_Fire.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-004","title":"Sociology","smallImage":"images/small/(Razglednice) Back To Basics/Sociology.webp","originalImage":"images/original/(Razglednice) Back To Basics/Sociology.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-005","title":"Heartbroken","smallImage":"images/small/(Razglednice) Back To Basics/Heartbroken.webp","originalImage":"images/original/(Razglednice) Back To Basics/Heartbroken.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-006","title":"When in Rome","smallImage":"images/small/(Razglednice) Back To Basics/When_In_Rome_S_Crtom.webp","originalImage":"images/original/(Razglednice) Back To Basics/When_In_Rome_S_Crtom.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-007","title":"It's a Date","smallImage":"images/small/(Razglednice) Back To Basics/It's_A_Date.webp","originalImage":"images/original/(Razglednice) Back To Basics/It's_A_Date.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-008","title":"Ties","smallImage":"images/small/(Razglednice) Back To Basics/Ties.webp","originalImage":"images/original/(Razglednice) Back To Basics/Ties.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-009","title":"Cherries","smallImage":"images/small/(Razglednice) Back To Basics/Cherries.webp","originalImage":"images/original/(Razglednice) Back To Basics/Cherries.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-010","title":"Lemon Water","smallImage":"images/small/(Razglednice) Back To Basics/Lemon_Water.webp","originalImage":"images/original/(Razglednice) Back To Basics/Lemon_Water.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-011","title":"Chef's Kiss","smallImage":"images/small/(Razglednice) Back To Basics/Chef's_Kiss.webp","originalImage":"images/original/(Razglednice) Back To Basics/Chef's_Kiss.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-012","title":"Savanna Color","smallImage":"images/small/(Razglednice) Back To Basics/Savanna_Color.webp","originalImage":"images/original/(Razglednice) Back To Basics/Savanna_Color.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-013","title":"Pretty Woman","smallImage":"images/small/(Razglednice) Back To Basics/Pretty_Woman.webp","originalImage":"images/original/(Razglednice) Back To Basics/Pretty_Woman.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-014","title":"Three Yolks","smallImage":"images/small/(Razglednice) Back To Basics/Three_Yolks.webp","originalImage":"images/original/(Razglednice) Back To Basics/Three_Yolks.webp","orientation":"portrait","limitedEdition":false}
+      ]
+    }
+  ]
+}
