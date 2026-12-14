@@ -3,7 +3,8 @@
     {
       "id": "zodiac",
       "title": "Zodiac",
-      "description": "Dvanaest znakova, dvanaest karaktera. Ograničena kolekcija od 15 primjeraka po radu.",
+      "keywords": ["identitet", "percepcija", "simboli", "autoportret"],
+      "description": "Zodiac je serija od dvanaest digitalnih radova nastalih iz jednog autoportreta. Svaki rad reinterpretira isto lice u drugi horoskopski znak kroz promjene palete boja, šminke, frizure i simboličkih detalja.\n\nProjekt je započeo kao eksperiment prerade postojećeg motiva, umjesto stvaranja novog. Ponavljanjem istog lica postupno se pretvorio u istraživanje načina na koji jedan subjekt može generirati brojne verzije samoga sebe, odnosno kako se identitet neprestano mijenja ovisno o kontekstu i percepciji promatrača.\n\nZodiac odražava moj interes za identitet kao nešto nestalno – nešto što se neprestano oblikuje kroz način na koji smo viđeni i simbole koji nam se pripisuju.",
       "artworks": [
         {"id":"TR-ZOD-001","title":"Aries","smallImage":"images/small/ZODIAC/Aries.webp","originalImage":"images/original/ZODIAC/Aries.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
         {"id":"TR-ZOD-002","title":"Taurus","smallImage":"images/small/ZODIAC/Taurus.webp","originalImage":"images/original/ZODIAC/Taurus.webp","width":782,"height":1000,"orientation":"portrait","limitedEdition":true,"editionSize":15,"price":35},
@@ -22,7 +23,8 @@
     {
       "id": "art-deco",
       "title": "Art Deco",
-      "description": "Snažne linije, duboki tonovi i elegancija prošlih desetljeća.",
+      "keywords": ["kontrast", "elegancija", "napetost", "drama"],
+      "description": "Znate onu priču da su blagdani smješteni u zimsko doba godine kako bi zagrljajima, zajedništvom i hranom utoplili te ukrasom nadomjestili svu pustoš, mrak i hladnu bol koju sa sobom donosi zima? Ta priča o komplementarnom kontrastu za mene je priča o Art Decou.\n\nCrvena na crnoj podlozi djeluje poput lampice u mraku proždiruće zimske noći. Topli zatvoreni prostori, plesne dvorane i kazališta, poput svjetlucavog bora i obilnog obroka, „otkupljuju” sreću, pružaju uzbuđenje i čine da vrijeme brže i ugodnije prođe u inače depresivnom dijelu godine.\n\nKolekcija Art Deco donosi seriju dramatičnih radova koji bude osjećaj znatiželjne napetosti, poput uzdaha koji se penje iz utrobe zatrovane tremom tik pred izlazak na scenu. U njima se isprepliću suzdržanost i strast, elegancija i nelagoda. Motivi su visoke pete, kravate i ljubavnici u tangu – simboli ljepote koja istodobno grije i peče.",
       "artworks": [
         {"id":"TR-DEC-001","title":"Goddess","smallImage":"images/small/Art Deco/Goddess.webp","originalImage":"images/original/Art Deco/Goddess.webp","orientation":"portrait","limitedEdition":false},
         {"id":"TR-DEC-002","title":"Mistress","smallImage":"images/small/Art Deco/Mistress.webp","originalImage":"images/original/Art Deco/Mistress.webp","orientation":"portrait","limitedEdition":false},
@@ -38,10 +40,11 @@
     {
       "id": "dance-study",
       "title": "Dance Study",
-      "description": "Studije pokreta, bliskosti i tihe snage tijela.",
+      "keywords": ["povjerenje", "tijelo", "odnos", "ritam"],
+      "description": "Ova kolekcija govori o društvenom plesu iz osobne perspektive žene koja pleše u ulozi followerice, najčešće u paru s muškarcem u ulozi leadera. Putovanje je podijeljeno u šest ključnih trenutaka: Poštovanje, Povezanost, Povjerenje, Ranjivost, Vrhunac i Trans. U svakom radu dijelovi tijela obojeni su plavom bojom, stvarajući kartu mjesta na kojima se pojedini osjećaji nastanjuju.\n\nPoštovanje započinje u rukama – u načinu na koji prilazim, držim i bivam držana. Povezanost se produbljuje kroz blizinu, prsa uz prsa, gdje ples postaje zajednička priča. Povjerenje dolazi prirodno: oslanjam svoje tijelo na njegovu energiju, pretvarajući je u okrete i valove, dok on vjeruje da će njegova namjera biti primljena i ostvarena. Ranjivost je otvorenost koja iz toga proizlazi – spremnost da budem viđena, zajedno sa svojim pogreškama. Vrhunac je tihi osjećaj zajedničkog uspjeha kada se pokret i dah usklade, a Trans trenutak u kojem radost i ritam nadilaze tijela te se čini kao da pleše cijela prostorija.",
       "artworks": [
         {"id":"TR-DAN-001","title":"Core Connection","smallImage":"images/small/Dance Study/Core_Connection.webp","originalImage":"images/original/Dance Study/Core_Connection.webp","orientation":"portrait","limitedEdition":false},
-        {"id":"TR-DAN-002","title":"Peak sa svjetlom","smallImage":"images/small/Dance Study/Peak_Sa_Svjetlom.webp","originalImage":"images/original/Dance Study/Peak_Sa_Svjetlom.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-DAN-002","title":"Peak","smallImage":"images/small/Dance Study/Peak_Sa_Svjetlom.webp","originalImage":"images/original/Dance Study/Peak_Sa_Svjetlom.webp","orientation":"portrait","limitedEdition":false},
         {"id":"TR-DAN-003","title":"Respect","smallImage":"images/small/Dance Study/Respect.webp","originalImage":"images/original/Dance Study/Respect.webp","orientation":"portrait","limitedEdition":false},
         {"id":"TR-DAN-004","title":"Trance","smallImage":"images/small/Dance Study/Trance.webp","originalImage":"images/original/Dance Study/Trance.webp","orientation":"portrait","limitedEdition":false},
         {"id":"TR-DAN-005","title":"Trust","smallImage":"images/small/Dance Study/Trust.webp","originalImage":"images/original/Dance Study/Trust.webp","orientation":"portrait","limitedEdition":false},
@@ -51,7 +54,8 @@
     {
       "id": "cocktails",
       "title": "Cocktails",
-      "description": "Mali rituali, ljetne boje i priče ispričane uz piće.",
+      "keywords": ["užitak", "putovanja", "rituali", "nostalgija"],
+      "description": "Hrana i piće među najčešćim su motivima mojih ilustracija. Inspirirana ljetnim putovanjima, boravcima uz more i svakodnevnim ritualima, stvaram živopisne, osvježavajuće prizore koji slave ugodu, užitak i uspomene koje vežemo uz mjesta, okuse i male luksuze.\n\nPoznate motive pretvaram u intenzivne, pomalo sanjive trenutke koji nastoje sačuvati osjećaj proživljenog zadovoljstva. Ova kolekcija govori o ljepoti svakodnevnih rituala i o načinu na koji mirisi, okusi i atmosfera mogu postati trajni dio naših sjećanja.",
       "artworks": [
         {"id":"TR-COC-001","title":"Cosmopolitana","smallImage":"images/small/Cocktails/Cosmopolitana.webp","originalImage":"images/original/Cocktails/Cosmopolitana.webp","orientation":"portrait","limitedEdition":false},
         {"id":"TR-COC-002","title":"Piña Colada","smallImage":"images/small/Cocktails/Pina_Colada.webp","originalImage":"images/original/Cocktails/Pina_Colada.webp","orientation":"portrait","limitedEdition":false},
@@ -66,7 +70,8 @@
     {
       "id": "fall-and-bells",
       "title": "Fall & Bells",
-      "description": "Topli okusi i mirna atmosfera hladnijih dana.",
+      "keywords": ["utjeha", "dom", "mirisi", "rituali"],
+      "description": "Jesen i zima, lagano gašenje i suton godine, godišnja su doba koja od nas traže da prema sebi budemo posebno nježni. Ovo nije vrijeme velikih promjena, već prilika za tiho zbrajanje i oduzimanje dojmova. Razdoblje mira i pomirenja. Ono traži da se zaogrnemo u toplinu svoga doma te uronimo u ugodne mirise i okuse, zagrljaje, tople riječi, opipljivo, tjelesno i osjetilno.\n\nOva kolekcija donosi seriju prizemnih, opipljivih radova koji prizivaju olfaktivni i gustativni doživljaj. Motivi su mirisne, svježe pite, tekuća čokolada, topli napitci, kuhano vino, romantični susreti u kino dvoranama te hrskave korice tradicionalnih poslastica.",
       "artworks": [
         {"id":"TR-FAL-001","title":"Apple Cider","smallImage":"images/small/Fall And Bells/Apple_Cider.webp","originalImage":"images/original/Fall And Bells/Apple_Cider.webp","orientation":"portrait","limitedEdition":false},
         {"id":"TR-FAL-002","title":"Apple Pie","smallImage":"images/small/Fall And Bells/Apple_Pie.webp","originalImage":"images/original/Fall And Bells/Apple_Pie.webp","orientation":"portrait","limitedEdition":false},
@@ -95,7 +100,7 @@
         {"id":"TR-BAS-009","title":"Cherries","smallImage":"images/small/(Razglednice) Back To Basics/Cherries.webp","originalImage":"images/original/(Razglednice) Back To Basics/Cherries.webp","orientation":"portrait","limitedEdition":false},
         {"id":"TR-BAS-010","title":"Lemon Water","smallImage":"images/small/(Razglednice) Back To Basics/Lemon_Water.webp","originalImage":"images/original/(Razglednice) Back To Basics/Lemon_Water.webp","orientation":"portrait","limitedEdition":false},
         {"id":"TR-BAS-011","title":"Chef's Kiss","smallImage":"images/small/(Razglednice) Back To Basics/Chef's_Kiss.webp","originalImage":"images/original/(Razglednice) Back To Basics/Chef's_Kiss.webp","orientation":"portrait","limitedEdition":false},
-        {"id":"TR-BAS-012","title":"Savanna Color","smallImage":"images/small/(Razglednice) Back To Basics/Savanna_Color.webp","originalImage":"images/original/(Razglednice) Back To Basics/Savanna_Color.webp","orientation":"portrait","limitedEdition":false},
+        {"id":"TR-BAS-012","title":"Savanna","smallImage":"images/small/(Razglednice) Back To Basics/Savanna_Color.webp","originalImage":"images/original/(Razglednice) Back To Basics/Savanna_Color.webp","orientation":"portrait","limitedEdition":false},
         {"id":"TR-BAS-013","title":"Pretty Woman","smallImage":"images/small/(Razglednice) Back To Basics/Pretty_Woman.webp","originalImage":"images/original/(Razglednice) Back To Basics/Pretty_Woman.webp","orientation":"portrait","limitedEdition":false},
         {"id":"TR-BAS-014","title":"Three Yolks","smallImage":"images/small/(Razglednice) Back To Basics/Three_Yolks.webp","originalImage":"images/original/(Razglednice) Back To Basics/Three_Yolks.webp","orientation":"portrait","limitedEdition":false}
       ]

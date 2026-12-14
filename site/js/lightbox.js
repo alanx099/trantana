@@ -9,6 +9,16 @@ window.TrentanaLightbox = (() => {
   let trigger = null;
   let requestId = 0;
 
+  const trackArtworkView = (artwork) => {
+    window.TrantanaAnalytics?.track('view_item', {
+      items: [{
+        item_id: artwork.id,
+        item_name: artwork.title,
+        item_category: artwork.collection
+      }]
+    });
+  };
+
   const show = (index) => {
     current = (index + artworks.length) % artworks.length;
     const artwork = artworks[current];
@@ -18,6 +28,7 @@ window.TrentanaLightbox = (() => {
     loader.hidden = false;
     title.textContent = `${artwork.title} · ${artwork.id}`;
     counter.textContent = `${current + 1} / ${artworks.length}`;
+    trackArtworkView(artwork);
 
     const largeImage = new Image();
     largeImage.onload = () => {
@@ -81,4 +92,3 @@ window.TrentanaLightbox = (() => {
     open
   };
 })();
-
